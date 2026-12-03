@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 148 32" role="img" aria-label="mailguard">
+  <svg x="0" y="4" width="34.125" height="26" viewBox="0.5 5 31.5 24" fill="none" stroke="#ececec" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M2 9h24v16H2z"/>
+    <path d="M2 9l8 8 20.5-10.25"/>
+  </svg>
+  <text x="42" y="22" fill="#ececec" font-family="Geist Mono, ui-monospace, monospace" font-size="19" font-weight="600" letter-spacing="-0.45">mailguard</text>
+</svg>

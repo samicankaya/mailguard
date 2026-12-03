@@ -1,3 +1,8 @@
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="docs/logo-dark.svg">
+  <img src="docs/logo-light.svg" alt="MailGuard" height="40">
+</picture>
+
 # MailGuard
 
 Checks whether a domain is protected against email spoofing. Type a domain, and MailGuard reads its SPF, DMARC and MX records, follows every SPF include the way a receiving mail server would, and explains what's wrong in plain language.

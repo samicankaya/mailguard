@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { Geist, Geist_Mono } from "next/font/google";
+import { LogoMark } from "@/components/logo-mark";
 import "./globals.css";
 
 const geistSans = Geist({ variable: "--font-geist-sans", subsets: ["latin", "latin-ext"] });
@@ -24,7 +25,8 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
       <body className="min-h-full flex flex-col font-sans">
         <header className="border-b border-line">
           <div className="mx-auto flex max-w-3xl items-center justify-between px-5 py-4">
-            <Link href="/" className="font-mono text-sm font-semibold tracking-tight">
+            <Link href="/" className="flex items-center gap-2 font-mono text-sm font-semibold tracking-tight">
+              <LogoMark height={18} />
               mailguard
             </Link>
             <a
