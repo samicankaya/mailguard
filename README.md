@@ -2,7 +2,7 @@
 
 Checks whether a domain is protected against email spoofing. Type a domain, and MailGuard reads its SPF, DMARC and MX records, follows every SPF include the way a receiving mail server would, and explains what's wrong in plain language.
 
-**Live:** _add your Vercel URL here_
+**Live:** https://mailguard-self.vercel.app
 
 ![Report for example.com](docs/screenshot.png)
 
