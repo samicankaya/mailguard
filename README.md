@@ -4,7 +4,7 @@ Checks whether a domain is protected against email spoofing. Type a domain, and 
 
 **Live:** _add your Vercel URL here_
 
-![Report for a domain with two DMARC records](docs/screenshot.png)
+![Report for example.com](docs/screenshot.png)
 
 Built with Next.js 16 (App Router, Cache Components), TypeScript and Tailwind, deployed on Vercel.
 
