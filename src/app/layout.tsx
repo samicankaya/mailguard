@@ -37,10 +37,21 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
         </header>
         <div className="mx-auto w-full max-w-3xl flex-1 px-5 py-10">{children}</div>
         <footer className="border-t border-line">
-          <p className="mx-auto max-w-3xl px-5 py-5 text-xs text-muted">
-            Reads public DNS records only. DKIM isn&apos;t checked because its selector name isn&apos;t
-            discoverable from DNS.
-          </p>
+          <div className="mx-auto flex max-w-3xl flex-col gap-2 px-5 py-5 text-xs text-muted sm:flex-row sm:items-center sm:justify-between">
+            <p>
+              Reads public DNS records only. DKIM isn&apos;t checked because its selector name isn&apos;t
+              discoverable from DNS.
+            </p>
+            <p className="shrink-0">
+              Powered by{" "}
+              <a
+                href="https://github.com/samicankaya"
+                className="font-medium text-foreground underline-offset-2 hover:underline"
+              >
+                Sami
+              </a>
+            </p>
+          </div>
         </footer>
       </body>
     </html>
